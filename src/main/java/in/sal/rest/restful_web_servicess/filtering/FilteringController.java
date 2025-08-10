@@ -32,8 +32,10 @@ public class FilteringController
 		
 		MappingJacksonValue mappingJacksonValue=new MappingJacksonValue(someBean);
 		
-		SimpleBeanPropertyFilter filter=SimpleBeanPropertyFilter.filterOutAllExcept("field1","field3");
-		FilterProvider filters=new SimpleFilterProvider().addFilter("SomeBeanFilter", filter);
+		SimpleBeanPropertyFilter filter=SimpleBeanPropertyFilter
+				.filterOutAllExcept("field1","field3");
+		FilterProvider filters=new SimpleFilterProvider()
+				.addFilter("SomeBeanFilter", filter);
 		mappingJacksonValue.setFilters(filters);
 		
 		return mappingJacksonValue;
@@ -47,8 +49,10 @@ public class FilteringController
 		MappingJacksonValue mappingJacksonValue=new MappingJacksonValue(list);
 		
 		
-		SimpleBeanPropertyFilter filter=SimpleBeanPropertyFilter.filterOutAllExcept("field2");
-		FilterProvider filters=new SimpleFilterProvider().addFilter("SomeBeanFilter", filter);
+		SimpleBeanPropertyFilter filter=SimpleBeanPropertyFilter
+				.filterOutAllExcept("field2");
+		FilterProvider filters=new SimpleFilterProvider()
+				.addFilter("SomeBeanFilter", filter);
 		mappingJacksonValue.setFilters(filters);
 		
 		return mappingJacksonValue;

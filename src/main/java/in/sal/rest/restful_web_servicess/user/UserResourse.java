@@ -79,7 +79,7 @@ public class UserResourse
 	@PutMapping("/users/{id}")
 	public User updateUser(@PathVariable int id, @RequestBody User user)
 	{
-		user.getId();
+		user.setId(id);
 		return service.update(user);
 	}
 }
